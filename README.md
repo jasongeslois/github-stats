@@ -1,10 +1,14 @@
 # GitHub stats for jasongeslois
 
 <div align="center">
-<img src="https://github.com/jasongeslois/github-stats/blob/generated/overview.svg#gh-dark-mode-only" alt="GitHub overview statistics" />
-<img src="https://github.com/jasongeslois/github-stats/blob/generated/languages.svg#gh-dark-mode-only" alt="Languages used" />
-<img src="https://github.com/jasongeslois/github-stats/blob/generated/overview.svg#gh-light-mode-only" alt="GitHub overview statistics" />
-<img src="https://github.com/jasongeslois/github-stats/blob/generated/languages.svg#gh-light-mode-only" alt="Languages used" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jasongeslois/github-stats/raw/generated/overview.svg#gh-dark-mode-only" />
+  <img src="https://github.com/jasongeslois/github-stats/raw/generated/overview.svg" alt="GitHub overview statistics" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/jasongeslois/github-stats/raw/generated/languages.svg#gh-dark-mode-only" />
+  <img src="https://github.com/jasongeslois/github-stats/raw/generated/languages.svg" alt="Languages used" />
+</picture>
 </div>
 
 These are the overview and language cards shown on my
